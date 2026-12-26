@@ -1,0 +1,4 @@
+# Kameradan kaydedilen fotoğraflar GitHub'a gitmesin
+kamera.jpg
+__pycache__/
+.vscode/
